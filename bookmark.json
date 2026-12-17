@@ -12,7 +12,7 @@
             },
             {
                 "dateAdded": 1796259469121,
-                "dateLastUsed": 1797299538644,
+                "dateLastUsed": 1797324755610,
                 "id": "4609",
                 "index": 1,
                 "parentId": "1",
@@ -24,7 +24,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797302327750,
+                        "dateLastUsed": 1797477716899,
                         "id": "4626",
                         "index": 0,
                         "parentId": "4610",
@@ -101,7 +101,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797305023961,
+                        "dateLastUsed": 1797402726784,
                         "id": "4633",
                         "index": 8,
                         "parentId": "4610",
@@ -219,10 +219,20 @@
                         "syncing": true,
                         "title": "ai.skyhearing.cn/mcp-auth/login",
                         "url": "https://ai.skyhearing.cn/mcp-auth/login"
+                    },
+                    {
+                        "dateAdded": 1797321875517,
+                        "dateLastUsed": 1797322962489,
+                        "id": "4944",
+                        "index": 21,
+                        "parentId": "4610",
+                        "syncing": true,
+                        "title": "经管参谋 · UI 重新设计",
+                        "url": "https://e5halke5.qwenwork.host/"
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1796897671092,
+                "dateGroupModified": 1797321878947,
                 "id": "4610",
                 "index": 2,
                 "parentId": "1",
@@ -233,7 +243,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797242639480,
+                        "dateLastUsed": 1797477236498,
                         "id": "4644",
                         "index": 0,
                         "parentId": "4611",
@@ -243,7 +253,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797242625082,
+                        "dateLastUsed": 1797399705388,
                         "id": "4645",
                         "index": 1,
                         "parentId": "4611",
@@ -471,7 +481,7 @@
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1797225426283,
+                "dateGroupModified": 1797321875517,
                 "id": "4611",
                 "index": 3,
                 "parentId": "1",
@@ -1167,7 +1177,7 @@
                     },
                     {
                         "dateAdded": 1796259469135,
-                        "dateLastUsed": 1797216272675,
+                        "dateLastUsed": 1797469601547,
                         "id": "4730",
                         "index": 4,
                         "parentId": "4615",
@@ -2463,7 +2473,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797214284274,
+                        "dateLastUsed": 1797311709818,
                         "id": "4881",
                         "index": 0,
                         "parentId": "4623",
@@ -2491,7 +2501,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797298451074,
+                        "dateLastUsed": 1797476873572,
                         "id": "4884",
                         "index": 3,
                         "parentId": "4623",
@@ -2537,6 +2547,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
+                        "dateLastUsed": 1797477463603,
                         "id": "4889",
                         "index": 8,
                         "parentId": "4623",
@@ -2555,6 +2566,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
+                        "dateLastUsed": 1797412891319,
                         "id": "4891",
                         "index": 10,
                         "parentId": "4623",
@@ -2564,6 +2576,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
+                        "dateLastUsed": 1797483221788,
                         "id": "4892",
                         "index": 11,
                         "parentId": "4623",
@@ -2609,6 +2622,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
+                        "dateLastUsed": 1797483153105,
                         "id": "4897",
                         "index": 16,
                         "parentId": "4623",
@@ -2654,26 +2668,8 @@
                     },
                     {
                         "dateAdded": 1796259469141,
-                        "id": "4902",
-                        "index": 21,
-                        "parentId": "4623",
-                        "syncing": true,
-                        "title": "主页 - 扣子",
-                        "url": "https://www.coze.cn/home"
-                    },
-                    {
-                        "dateAdded": 1796259469141,
-                        "id": "4903",
-                        "index": 22,
-                        "parentId": "4623",
-                        "syncing": true,
-                        "title": "扣子空间",
-                        "url": "https://space.coze.cn/"
-                    },
-                    {
-                        "dateAdded": 1796259469141,
                         "id": "4904",
-                        "index": 23,
+                        "index": 21,
                         "parentId": "4623",
                         "syncing": true,
                         "title": "Claude Code 概述 - Claude Code Docs",
@@ -2682,7 +2678,7 @@
                     {
                         "dateAdded": 1796259469141,
                         "id": "4905",
-                        "index": 24,
+                        "index": 22,
                         "parentId": "4623",
                         "syncing": true,
                         "title": "Web端使用链路｜千问办公帮助中心",
