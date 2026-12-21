@@ -12,7 +12,7 @@
             },
             {
                 "dateAdded": 1796259469121,
-                "dateLastUsed": 1797324755610,
+                "dateLastUsed": 1797829789706,
                 "id": "4609",
                 "index": 1,
                 "parentId": "1",
@@ -24,7 +24,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797477716899,
+                        "dateLastUsed": 1797830224782,
                         "id": "4626",
                         "index": 0,
                         "parentId": "4610",
@@ -34,7 +34,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1796864182543,
+                        "dateLastUsed": 1797834769192,
                         "id": "4627",
                         "index": 1,
                         "parentId": "4610",
@@ -44,7 +44,7 @@
                     },
                     {
                         "dateAdded": 1796692160525,
-                        "dateLastUsed": 1796970502323,
+                        "dateLastUsed": 1797835696906,
                         "id": "4933",
                         "index": 2,
                         "parentId": "4610",
@@ -54,46 +54,8 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1796692185844,
-                        "id": "4628",
-                        "index": 3,
-                        "parentId": "4610",
-                        "syncing": true,
-                        "title": "业财一体化平台",
-                        "url": "https://csfssc-pre.tuopukeji.cn/ecs_console/index.html#/login"
-                    },
-                    {
-                        "dateAdded": 1796259469132,
-                        "id": "4629",
-                        "index": 4,
-                        "parentId": "4610",
-                        "syncing": true,
-                        "title": "业财系统葵花宝典",
-                        "url": "https://www.kdocs.cn/l/cuB7ccqqJWxB"
-                    },
-                    {
-                        "dateAdded": 1796259469132,
-                        "id": "4630",
-                        "index": 5,
-                        "parentId": "4610",
-                        "syncing": true,
-                        "title": "南山数字权益",
-                        "url": "https://dashboard.tuopukeji.cn/#/login"
-                    },
-                    {
-                        "dateAdded": 1796259469132,
-                        "dateLastUsed": 1796692199165,
-                        "id": "4631",
-                        "index": 6,
-                        "parentId": "4610",
-                        "syncing": true,
-                        "title": "南山新架构梳理",
-                        "url": "https://doc.weixin.qq.com/sheet/e3_Aa8AoAYyAMQCNajFTEXQUS2yVx1T0?scode=ANcAowe9AGkQw5dggjAa8AoAYyAMQ&tab=000004"
-                    },
-                    {
-                        "dateAdded": 1796259469132,
                         "id": "4632",
-                        "index": 7,
+                        "index": 3,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "元年云",
@@ -103,7 +65,7 @@
                         "dateAdded": 1796259469132,
                         "dateLastUsed": 1797402726784,
                         "id": "4633",
-                        "index": 8,
+                        "index": 4,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "官网H5",
@@ -112,7 +74,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4634",
-                        "index": 9,
+                        "index": 5,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "【钉钉】ATT 敏捷跟踪",
@@ -120,9 +82,9 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1796714992628,
+                        "dateLastUsed": 1797828724456,
                         "id": "4635",
-                        "index": 10,
+                        "index": 6,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "公众号",
@@ -131,7 +93,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4636",
-                        "index": 11,
+                        "index": 7,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "DsLink-五分钟实现搭建场景",
@@ -140,7 +102,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4637",
-                        "index": 12,
+                        "index": 8,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "Docs",
@@ -149,7 +111,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4638",
-                        "index": 13,
+                        "index": 9,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "前瞻网 - 发现趋势 预见未来_行业趋势研究报告_行业分析报告_产业规划",
@@ -158,7 +120,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4639",
-                        "index": 14,
+                        "index": 10,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "每刻报销",
@@ -167,7 +129,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4640",
-                        "index": 15,
+                        "index": 11,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "销帮帮",
@@ -176,7 +138,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4641",
-                        "index": 16,
+                        "index": 12,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "合思",
@@ -186,7 +148,7 @@
                         "dateAdded": 1796259469132,
                         "dateLastUsed": 1796692215075,
                         "id": "4642",
-                        "index": 17,
+                        "index": 13,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "api开发手册",
@@ -195,7 +157,7 @@
                     {
                         "dateAdded": 1796259469132,
                         "id": "4643",
-                        "index": 18,
+                        "index": 14,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "企业服务大厅 - 企业信息",
@@ -205,7 +167,7 @@
                         "dateAdded": 1796783223924,
                         "dateLastUsed": 1796970511491,
                         "id": "4934",
-                        "index": 19,
+                        "index": 15,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "经管参谋 · POC 申请",
@@ -214,7 +176,7 @@
                     {
                         "dateAdded": 1796897671092,
                         "id": "4939",
-                        "index": 20,
+                        "index": 16,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "ai.skyhearing.cn/mcp-auth/login",
@@ -224,7 +186,7 @@
                         "dateAdded": 1797321875517,
                         "dateLastUsed": 1797322962489,
                         "id": "4944",
-                        "index": 21,
+                        "index": 17,
                         "parentId": "4610",
                         "syncing": true,
                         "title": "经管参谋 · UI 重新设计",
@@ -232,7 +194,7 @@
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1797321878947,
+                "dateGroupModified": 1797494851575,
                 "id": "4610",
                 "index": 2,
                 "parentId": "1",
@@ -243,7 +205,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797477236498,
+                        "dateLastUsed": 1797759326183,
                         "id": "4644",
                         "index": 0,
                         "parentId": "4611",
@@ -253,7 +215,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797399705388,
+                        "dateLastUsed": 1797822422123,
                         "id": "4645",
                         "index": 1,
                         "parentId": "4611",
@@ -282,7 +244,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797234763848,
+                        "dateLastUsed": 1797493551055,
                         "id": "4647",
                         "index": 4,
                         "parentId": "4611",
@@ -1177,7 +1139,7 @@
                     },
                     {
                         "dateAdded": 1796259469135,
-                        "dateLastUsed": 1797469601547,
+                        "dateLastUsed": 1797577874552,
                         "id": "4730",
                         "index": 4,
                         "parentId": "4615",
@@ -2473,7 +2435,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797311709818,
+                        "dateLastUsed": 1797815751470,
                         "id": "4881",
                         "index": 0,
                         "parentId": "4623",
@@ -2501,7 +2463,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797476873572,
+                        "dateLastUsed": 1797577121590,
                         "id": "4884",
                         "index": 3,
                         "parentId": "4623",
@@ -2683,10 +2645,20 @@
                         "syncing": true,
                         "title": "Web端使用链路｜千问办公帮助中心",
                         "url": "https://qwenwork.cn/docs/getting-started/basic-workflow?spm=7054cd9.7f2cac7b.0.0.666a653bQiBFps"
+                    },
+                    {
+                        "dateAdded": 1797494851575,
+                        "dateLastUsed": 1797582842505,
+                        "id": "4949",
+                        "index": 23,
+                        "parentId": "4623",
+                        "syncing": true,
+                        "title": "访问控制-火山引擎",
+                        "url": "https://console.volcengine.com/iam/keymanage"
                     }
                 ],
                 "dateAdded": 1796259469122,
-                "dateGroupModified": 1796259469141,
+                "dateGroupModified": 1797494859740,
                 "id": "4623",
                 "index": 14,
                 "parentId": "1",
