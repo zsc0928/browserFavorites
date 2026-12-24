@@ -12,7 +12,7 @@
             },
             {
                 "dateAdded": 1796259469121,
-                "dateLastUsed": 1797829789706,
+                "dateLastUsed": 1797915751865,
                 "id": "4609",
                 "index": 1,
                 "parentId": "1",
@@ -24,7 +24,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797830224782,
+                        "dateLastUsed": 1798006355546,
                         "id": "4626",
                         "index": 0,
                         "parentId": "4610",
@@ -63,7 +63,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797402726784,
+                        "dateLastUsed": 1797839423326,
                         "id": "4633",
                         "index": 4,
                         "parentId": "4610",
@@ -82,7 +82,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797828724456,
+                        "dateLastUsed": 1798094141240,
                         "id": "4635",
                         "index": 6,
                         "parentId": "4610",
@@ -137,6 +137,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
+                        "dateLastUsed": 1797835732040,
                         "id": "4641",
                         "index": 12,
                         "parentId": "4610",
@@ -184,7 +185,7 @@
                     },
                     {
                         "dateAdded": 1797321875517,
-                        "dateLastUsed": 1797322962489,
+                        "dateLastUsed": 1797835762573,
                         "id": "4944",
                         "index": 17,
                         "parentId": "4610",
@@ -205,7 +206,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797759326183,
+                        "dateLastUsed": 1798093152434,
                         "id": "4644",
                         "index": 0,
                         "parentId": "4611",
@@ -215,7 +216,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797822422123,
+                        "dateLastUsed": 1798034621774,
                         "id": "4645",
                         "index": 1,
                         "parentId": "4611",
@@ -649,10 +650,19 @@
                         "syncing": true,
                         "title": "模板 - Canva可画",
                         "url": "https://www.canva.cn/templates"
+                    },
+                    {
+                        "dateAdded": 1798094844411,
+                        "id": "4954",
+                        "index": 22,
+                        "parentId": "4612",
+                        "syncing": true,
+                        "title": "Supabase",
+                        "url": "https://supabase.com/dashboard/project/vhxjhfcwldfncengtvhi"
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1796259469134,
+                "dateGroupModified": 1798094888379,
                 "id": "4612",
                 "index": 4,
                 "parentId": "1",
@@ -1092,7 +1102,7 @@
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1796259469135,
+                "dateGroupModified": 1798094879414,
                 "id": "4614",
                 "index": 6,
                 "parentId": "1",
@@ -1139,7 +1149,7 @@
                     },
                     {
                         "dateAdded": 1796259469135,
-                        "dateLastUsed": 1797577874552,
+                        "dateLastUsed": 1798077925182,
                         "id": "4730",
                         "index": 4,
                         "parentId": "4615",
@@ -2435,7 +2445,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797815751470,
+                        "dateLastUsed": 1798013614565,
                         "id": "4881",
                         "index": 0,
                         "parentId": "4623",
@@ -2463,7 +2473,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1797577121590,
+                        "dateLastUsed": 1798012792673,
                         "id": "4884",
                         "index": 3,
                         "parentId": "4623",
@@ -2658,7 +2668,7 @@
                     }
                 ],
                 "dateAdded": 1796259469122,
-                "dateGroupModified": 1797494859740,
+                "dateGroupModified": 1798094844411,
                 "id": "4623",
                 "index": 14,
                 "parentId": "1",
