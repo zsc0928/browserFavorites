@@ -2641,20 +2641,10 @@
                         "url": "https://code.claude.com/docs/zh-CN/overview"
                     },
                     {
-                        "dateAdded": 1796259469141,
-                        "dateLastUsed": 1798160764609,
-                        "id": "4905",
-                        "index": 22,
-                        "parentId": "4623",
-                        "syncing": true,
-                        "title": "Web端使用链路｜千问办公帮助中心",
-                        "url": "https://qwenwork.cn/docs/getting-started/basic-workflow?spm=7054cd9.7f2cac7b.0.0.666a653bQiBFps"
-                    },
-                    {
                         "dateAdded": 1797494851575,
                         "dateLastUsed": 1797582842505,
                         "id": "4949",
-                        "index": 23,
+                        "index": 22,
                         "parentId": "4623",
                         "syncing": true,
                         "title": "访问控制-火山引擎",
