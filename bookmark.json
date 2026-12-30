@@ -12,7 +12,7 @@
             },
             {
                 "dateAdded": 1796259469121,
-                "dateLastUsed": 1797915751865,
+                "dateLastUsed": 1798592502253,
                 "id": "4609",
                 "index": 1,
                 "parentId": "1",
@@ -24,7 +24,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1798104120922,
+                        "dateLastUsed": 1798537673646,
                         "id": "4626",
                         "index": 0,
                         "parentId": "4610",
@@ -34,7 +34,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1797834769192,
+                        "dateLastUsed": 1798448403943,
                         "id": "4627",
                         "index": 1,
                         "parentId": "4610",
@@ -63,7 +63,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1798160803173,
+                        "dateLastUsed": 1798537681768,
                         "id": "4633",
                         "index": 4,
                         "parentId": "4610",
@@ -83,7 +83,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1798106022261,
+                        "dateLastUsed": 1798446738818,
                         "id": "4635",
                         "index": 6,
                         "parentId": "4610",
@@ -193,10 +193,20 @@
                         "syncing": true,
                         "title": "经管参谋 · UI 重新设计",
                         "url": "https://e5halke5.qwenwork.host/"
+                    },
+                    {
+                        "dateAdded": 1798537466701,
+                        "dateLastUsed": 1798592422712,
+                        "id": "4960",
+                        "index": 18,
+                        "parentId": "4610",
+                        "syncing": true,
+                        "title": "WorkBuddy 开放平台",
+                        "url": "https://open.workbuddy.cn/dashboard"
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1797494851575,
+                "dateGroupModified": 1798537466701,
                 "id": "4610",
                 "index": 2,
                 "parentId": "1",
@@ -207,7 +217,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1798093152434,
+                        "dateLastUsed": 1798537631747,
                         "id": "4644",
                         "index": 0,
                         "parentId": "4611",
@@ -217,7 +227,7 @@
                     },
                     {
                         "dateAdded": 1796259469132,
-                        "dateLastUsed": 1798034621774,
+                        "dateLastUsed": 1798537625771,
                         "id": "4645",
                         "index": 1,
                         "parentId": "4611",
@@ -654,6 +664,7 @@
                     },
                     {
                         "dateAdded": 1798094844411,
+                        "dateLastUsed": 1798448802775,
                         "id": "4954",
                         "index": 22,
                         "parentId": "4612",
@@ -663,7 +674,7 @@
                     }
                 ],
                 "dateAdded": 1796259469121,
-                "dateGroupModified": 1798094888379,
+                "dateGroupModified": 1798537270001,
                 "id": "4612",
                 "index": 4,
                 "parentId": "1",
@@ -1452,7 +1463,7 @@
                     },
                     {
                         "dateAdded": 1796259469136,
-                        "dateLastUsed": 1796876705636,
+                        "dateLastUsed": 1798449198034,
                         "id": "4762",
                         "index": 11,
                         "parentId": "4617",
@@ -2101,6 +2112,7 @@
                     },
                     {
                         "dateAdded": 1796259469139,
+                        "dateLastUsed": 1798289418120,
                         "id": "4846",
                         "index": 12,
                         "parentId": "4621",
@@ -2438,7 +2450,7 @@
                 "children": [
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1798102805136,
+                        "dateLastUsed": 1798544128094,
                         "id": "4881",
                         "index": 0,
                         "parentId": "4623",
@@ -2466,7 +2478,7 @@
                     },
                     {
                         "dateAdded": 1796259469141,
-                        "dateLastUsed": 1798096011696,
+                        "dateLastUsed": 1798532277172,
                         "id": "4884",
                         "index": 3,
                         "parentId": "4623",
@@ -2642,7 +2654,7 @@
                     },
                     {
                         "dateAdded": 1797494851575,
-                        "dateLastUsed": 1797582842505,
+                        "dateLastUsed": 1798194659919,
                         "id": "4949",
                         "index": 22,
                         "parentId": "4623",
